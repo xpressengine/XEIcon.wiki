@@ -1,8 +1,8 @@
-**[Home]()**
+**[Index](https://github.com/xpressengine/XEIcon/wiki)**
 
 **Guides**
-- [Contribution Guide](https://github.com/xpressengine/XEIcon/wiki/Design-Guide-for-Common-Icon)
-- [Design Guide for Common Icons]()
+- [Contribution Guide]()
+- [Design Guide for Common Icons](https://github.com/xpressengine/XEIcon/wiki/Design-Guide-for-Common-Icon)
 
 **Upgrading**
 - [Upgrading from 1.0.2 to 1.0.3]()
