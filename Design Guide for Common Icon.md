@@ -16,7 +16,7 @@ Icon library : XEIcon-common
 - 아이콘 라인 굵기는 Grid box 2칸, 즉 4px을 준수합니다.
 	- 라인 좌표 이동 : 최소 1px(박스의 절반)까지 허용합니다.
 
-![a1.jpg](../images/a1.jpg)
+![a1.jpg](../wiki/images/a1.jpg)
 
 - 아이콘 크기는 grid 면적을 되도록 모두 사용합니다. 
 	- 유사한 크기로 보이게 하기 위한 경우, 면적을 모두 사용하지 않습니다.
