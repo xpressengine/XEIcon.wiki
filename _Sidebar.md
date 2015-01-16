@@ -1,7 +1,7 @@
 **[Home]()**
 
 **Guides**
-- [Contribution Guide]()
+- [Contribution Guide](https://github.com/xpressengine/XEIcon/wiki/Design-Guide-for-Common-Icon)
 - [Design Guide for Common Icons]()
 
 **Upgrading**
