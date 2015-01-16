@@ -5,7 +5,6 @@ Icon library : XEIcon-common
 아이콘 제작 시 아래 가이드를 준수하여 제작합니다. 
 
 
-
 <br>
 ## Grid & Stroke 
 
@@ -21,8 +20,7 @@ Icon library : XEIcon-common
 - 아이콘 크기는 grid 면적을 되도록 모두 사용합니다. 
 	- 유사한 크기로 보이게 하기 위한 경우, 면적을 모두 사용하지 않습니다.
 
-![a-2.jpg](/files/1778)
-
+![grid-stroke-image01](../wiki/images/a2.jpg)
 
 
 
@@ -36,13 +34,13 @@ Icon library : XEIcon-common
 - 코너링시, 되도록 곡선을 사용합니다.
 	- 코너링 곡선을 원으로 확장하였을 때 원의 중심이 같아야 합니다. 
  
-![b1.jpg](/files/1799)
+![shape-images01](../wiki/images/a3.jpg)
 
 - 선의 마감은 되도록 지름 2칸의 원으로 마감합니다.
 	- 예외1 : 기 아이콘에 다른 형태로 의미가 부여되는 경우 
 	- 예외2 : 곡선 사용시 형태의 본질을 잃는 경우
 
-![b2.jpg](/files/1800)
+![shape-image02](../wiki/images/a4.jpg)
 
 
 
@@ -52,13 +50,13 @@ Icon library : XEIcon-common
 
 - '의미'보다 '형태' 를 떠올릴 수 있는 이름을 사용합니다. 
 
-![c1.jpg](/files/1785)
+![naming-image01](../wiki/images/a5.jpg)
 
 - 공통된 성질은 약속된 이름으로 통일합니다.
 	- 금지의 의미일때 'slash'를 사용합니다.
 	- 상용되는 언어기호가 있는 경우, 예외될 수 있습니다.
 
-![c2.jpg](/files/1786)
+![naming-image02](../wiki/images/a6.jpg)
 
 
 - 대문자를 사용하지 않습니다.
@@ -78,10 +76,10 @@ Icon library : XEIcon-common
 
 - 동일한 의미의 아이콘은 다양한 형태로 제공하지 않습니다.
 
-![d1.jpg](/files/1787)
+![Details-image01](../wiki/images/a7.jpg)
 
 	
 - 동일한 아이콘을 다양한 각도로 만들지 않습니다.
 	-  90, 180, 270, horizontal, vertical 의 각도변환은 SASS, LESS로 제공합니다.
 
-![d2.jpg](/files/1788)
+![Details-image02](../wiki/images/a8.jpg)
