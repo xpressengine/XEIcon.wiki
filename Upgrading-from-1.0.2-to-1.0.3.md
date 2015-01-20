@@ -2,7 +2,7 @@
 Of course, you need to update the XEIcon assets, but this is not part of this guide.
 
 
-<br>
+####  
 ### Syntax
 - `xe-*` -> `xi-*` (**Note**: `xi`, base class is only needed by Common-Icons)
 - `xe-x` -> `xi-lg`, `xi-2x`..
@@ -16,7 +16,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-<br>
+####  
 ### New Icon names
 **Interface & Direction**
 
