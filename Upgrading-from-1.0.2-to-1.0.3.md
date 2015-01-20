@@ -28,14 +28,14 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 - `share-arrow-alt2` -> `shuffle`
 
 
-** Edition, Design & Setting **
+**Edition, Design & Setting**
 - `wastebasket` -> `trash`
 - `brush` -> `paint-brush`
 - `tool` -> `cog`
 - `repair` -> `wrench`
 
 
-** Text, Alignment & Arrangement **
+**Text, Alignment & Arrangement**
 - `layout-left-two` -> `layout-left-mid`
 - `layout-side-center` -> `layout-center`
 - `layout-top-colum` -> `layout-top-three`
@@ -66,7 +66,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Vote, Rewards & Tag ** 
+**Vote, Rewards & Tag** 
 - `tag-a` -> `tag` 
 - `bookmark-spread` -> `book-spread`
 - `medal` -> `badge`
@@ -76,7 +76,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Status, Alert & Information **
+**Status, Alert & Information**
 - `status-check` -> `check`
 - `status-check-box` -> `check-box`
 - `status-check-boxout` -> `check-boxout`
@@ -98,7 +98,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Photo, Video & Audio **
+**Photo, Video & Audio**
 - `photo-camera-a` -> `camera`
 - `photo-camera-c` -> `camera-round`
 - `photo-camera-retro` -> `camera-retro`
@@ -129,7 +129,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Map, Location & Transportation **
+**Map, Location & Transportation**
 - `marker-pin` -> `marker`
 - `marker-circle-round` -> `pin-circle`
 - `marker-plus-round` -> `pin-plus`
@@ -141,7 +141,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Device & Hardware ** 
+**Device & Hardware** 
 - `monitor-mac` -> `monitor`
 - `print-paper` -> `printer`
 - `disk-old` -> `diskette`
@@ -150,7 +150,7 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Time & Schedule -> Time & Chart **
+**Time & Schedule -> Time & Chart**
 - `time-o` -> `time`
 - `clock` -> `alarm-clock`
 - `alarm-clock` -> `electronic-clock`
@@ -159,11 +159,11 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** File & Folder **
+**File & Folder**
 
 
 
-** Windows & Server **
+**Windows & Server**
 - `windows-forbidden` -> `windows-ban`
 - `windows-look` -> `widows-search`
 - `windows-forward` -> `windows-refresh`
@@ -172,10 +172,10 @@ Of course, you need to update the XEIcon assets, but this is not part of this gu
 
 
 
-** Programming **
+**Programming**
 
 
-** etc **
+**etc**
 - `briefcase-l` -> `briefcase`
 - `idea` -> `bulb`
 - `book-spread2` -> `books-spread`
